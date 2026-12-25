@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>离线提示 · 自媒体视觉工坊</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: #f5f7fa;
+        color: #0f1d3a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 32px 28px;
+        max-width: 420px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 8px 24px rgba(15, 29, 58, 0.06);
+      }
+      .badge {
+        display: inline-block;
+        background: #e8f1ff;
+        color: #1a6bff;
+        font-size: 13px;
+        font-weight: 600;
+        padding: 4px 12px;
+        border-radius: 6px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 20px;
+      }
+      p {
+        margin: 0 0 22px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: #475569;
+      }
+      button {
+        background: #1a6bff;
+        color: #ffffff;
+        border: none;
+        border-radius: 8px;
+        padding: 11px 22px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">离线运行状态</div>
+      <h1>当前未连接网络</h1>
+      <p>
+        自媒体视觉工坊的所有图片编辑、模板制作、批量水印和压缩均在本地浏览器完成。
+        若首次缓存已完成，请点击下方按钮返回主工作台继续离线创作。
+      </p>
+      <button onclick="location.href='./index.html'">返回视觉工坊</button>
+    </div>
+  </body>
+</html>
