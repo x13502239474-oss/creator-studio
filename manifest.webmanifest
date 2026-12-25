@@ -1,0 +1,33 @@
+{
+  "name": "自媒体视觉工坊 · Creator Studio",
+  "short_name": "视觉工坊",
+  "description": "纯本地离线自媒体封面排版、产品详情长图与批量修图工作台，所有图片均在本地处理，隐私安全。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1A6BFF",
+  "categories": ["productivity", "photo", "design"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
